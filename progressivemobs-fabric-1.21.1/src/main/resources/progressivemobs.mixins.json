@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.oharaicaine.progressivemobs.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["PlayerMixin", "PlayerAdvancementsMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
